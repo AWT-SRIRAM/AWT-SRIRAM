@@ -3,7 +3,7 @@
 # Hi, I'm SRIRAM S 👋
 
 <a href="https://github.com/AWT-SRIRAM">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Android+%26+Kotlin+Developer+%7C+Cloud+%26+AI+Enthusiast;Creator+of+MICA+%E2%80%94+Media%2C+Lossless+Music+%26+AI+Player;AWS+Cloud+Practitioner+%E2%80%A2+Redis+Cloud+%E2%80%A2+Cybersecurity+%26+Data" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Android+%26+Kotlin+Developer+%7C+Cloud%2C+Data+%26+AI;Creator+of+MICA+%E2%80%94+Media%2C+Lossless+Music+%26+AI+Player;AWS+Cloud+Practitioner+%E2%80%A2+Google+Data+%26+Cybersecurity" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,23 +17,25 @@
 
 ### 👨‍💻 About Me
 
-I'm **SRIRAM S** (`AWT-SRIRAM`) — an **Android, Cloud, and AI developer** focused on building fast, polished products across mobile apps, automation, data analytics, and the web.
+I'm **SRIRAM S** (`AWT-SRIRAM`) — an **Android, Cloud, Data, and AI developer** passionate about turning complex ideas into fast, clean, real-world software.
 
-- 📱 **Mobile Engineering:** Creator of **[MICA](https://github.com/AWT-SRIRAM/MICA)** — a native Android video & music player built with **Kotlin**, **Jetpack Compose**, **LibVLC**, and **Room**, featuring lossless FLAC/ALAC playback, AI subtitles & translation, Spotify/YouTube playlist import, **MICA JAM** sync, and a Liquid Glass UI.
-- 🤖 **Automation & AI:** Built Python subtitle pipelines and bots including **[SRM_AUTOSUB_BOT](https://github.com/AWT-SRIRAM/SRM_AUTOSUB_BOT)**, **[SRM_TAMIL_SUB](https://github.com/AWT-SRIRAM/SRM_TAMIL_SUB)**, **[anime-bot](https://github.com/AWT-SRIRAM/anime-bot)**, and **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)**.
-- 🌐 **Web & Data:** Built student platforms and analytics dashboards with **TypeScript**, **JavaScript**, **Python**, and **Streamlit** (**[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)**, **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)**, **[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)**, **[carbontracker](https://github.com/AWT-SRIRAM/carbontracker)**).
-- ☁️ **Cloud & Security:** Certified across **AWS Cloud**, **Oracle Cloud**, **Redis Cloud**, **Cybersecurity**, **Data Analytics**, and **Azure / Generative AI**.
+- 📱 **Android & Media Engineering:** Creator of **[MICA](https://github.com/AWT-SRIRAM/MICA)**, a native Android video & music player built with **Kotlin**, **Jetpack Compose**, **LibVLC**, and **Room** — featuring lossless FLAC/ALAC playback, AI subtitle generation & translation, Spotify/YouTube playlist import, **MICA JAM** listen-together sync, and a Liquid Glass UI.
+- 🤖 **AI & Automation Pipelines:** Built Python-based subtitle automation tools and bots including **[SRM_AUTOSUB_BOT](https://github.com/AWT-SRIRAM/SRM_AUTOSUB_BOT)**, **[SRM_TAMIL_SUB](https://github.com/AWT-SRIRAM/SRM_TAMIL_SUB)**, **[anime-bot](https://github.com/AWT-SRIRAM/anime-bot)**, and **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)**.
+- 🌐 **Web, Data & Student Platforms:** Built full-stack and analytics applications with **TypeScript**, **JavaScript**, **Python**, and **Streamlit** (**[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)**, **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)**, **[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)**, **[carbontracker](https://github.com/AWT-SRIRAM/carbontracker)**).
+- ⚡ **Engineering Approach:** Focused on smooth 60fps mobile performance, off-main-thread concurrency, automated **GitHub Actions** CI/CD, and cloud-ready architectures.
 
 ---
 
 ### 🏆 Certifications & Credentials
 
-- ☁️ **AWS Certified Cloud Practitioner** — Amazon Web Services
-- 🗄️ **Redis Associate Cloud Operator** — Redis
-- 🌐 **Oracle Cloud Certified** — Oracle
-- 🛡️ **Cybersecurity Professional** — Coursera (10-Course Specialization) & Ethical Hacking
-- 📊 **Data Analytics Professional** — Coursera (11-Course Specialization)
-- 🤖 **Microsoft Azure AI & Generative AI** — LinkedIn Learning
+| Domain | Certification | Issuer |
+| :--- | :--- | :--- |
+| **Cloud** | **AWS Certified Cloud Practitioner** | Amazon Web Services |
+| **Cloud & Data** | **Redis Associate Cloud Operator** | Redis |
+| **Cloud** | **Oracle Cloud Certified** | Oracle |
+| **Data Analytics** | **Google Data Analytics Professional Certificate** *(11 Courses)* | Google |
+| **Cybersecurity** | **Google Cybersecurity Professional Certificate** *(10 Courses)* & Ethical Hacking | Google |
+| **AI & Cloud** | **Microsoft Azure AI & Generative AI** | Microsoft / LinkedIn |
 
 ---
 
