@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Sriram S 👋
+# Hi, I'm SRIRAM S👋
 
 **Android & Full-Stack Developer • Building Fluid Media Experiences, AI Tools & Data Apps**
 
