@@ -17,12 +17,12 @@
 
 ### 👨‍💻 About Me
 
-I'm **Sriram S** (`AWT-SRIRAM`) — an **Android, Cloud, and AI developer** who enjoys building end-to-end products across mobile, automation, data analytics, and the web.
+I'm **SRIRAM S** (`AWT-SRIRAM`) — an **Android, Cloud, and AI developer** focused on building fast, polished products across mobile apps, automation, data analytics, and the web.
 
-- 📱 **Mobile Engineering ([MICA](https://github.com/AWT-SRIRAM/MICA)):** Building **MICA**, a native Android video & music player crafted with **Kotlin**, **Jetpack Compose**, **LibVLC**, and **Room** — featuring lossless FLAC/ALAC playback, AI subtitle generation & translation, Spotify/YouTube playlist import, **MICA JAM** listen-together sync, a Liquid Glass UI, and automated **GitHub Actions** releases.
-- 🤖 **Automation & AI Tooling:** Built Python-based subtitle pipelines and bots including **[SRM_AUTOSUB_BOT](https://github.com/AWT-SRIRAM/SRM_AUTOSUB_BOT)**, **[SRM_TAMIL_SUB](https://github.com/AWT-SRIRAM/SRM_TAMIL_SUB)**, **[anime-bot](https://github.com/AWT-SRIRAM/anime-bot)**, and **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)**.
-- 🌐 **Web & Data Apps:** Developed student & analytics platforms with **TypeScript**, **JavaScript**, **Python**, and **Streamlit** (**[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)**, **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)**, **[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)**, **[carbontracker](https://github.com/AWT-SRIRAM/carbontracker)**).
-- ☁️ **Cloud, Security & Data Foundation:** Backed by hands-on certifications in **AWS Cloud**, **Oracle Cloud**, **Redis Cloud**, **Cybersecurity**, **Data Analytics**, and **Azure / Generative AI**.
+- 📱 **Mobile Engineering:** Creator of **[MICA](https://github.com/AWT-SRIRAM/MICA)** — a native Android video & music player built with **Kotlin**, **Jetpack Compose**, **LibVLC**, and **Room**, featuring lossless FLAC/ALAC playback, AI subtitles & translation, Spotify/YouTube playlist import, **MICA JAM** sync, and a Liquid Glass UI.
+- 🤖 **Automation & AI:** Built Python subtitle pipelines and bots including **[SRM_AUTOSUB_BOT](https://github.com/AWT-SRIRAM/SRM_AUTOSUB_BOT)**, **[SRM_TAMIL_SUB](https://github.com/AWT-SRIRAM/SRM_TAMIL_SUB)**, **[anime-bot](https://github.com/AWT-SRIRAM/anime-bot)**, and **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)**.
+- 🌐 **Web & Data:** Built student platforms and analytics dashboards with **TypeScript**, **JavaScript**, **Python**, and **Streamlit** (**[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)**, **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)**, **[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)**, **[carbontracker](https://github.com/AWT-SRIRAM/carbontracker)**).
+- ☁️ **Cloud & Security:** Certified across **AWS Cloud**, **Oracle Cloud**, **Redis Cloud**, **Cybersecurity**, **Data Analytics**, and **Azure / Generative AI**.
 
 ---
 
@@ -39,15 +39,17 @@ I'm **Sriram S** (`AWT-SRIRAM`) — an **Android, Cloud, and AI developer** who 
 
 ### 🚀 Featured Projects
 
-| Project | What It Does | Stack |
+| Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
-| **[MICA](https://github.com/AWT-SRIRAM/MICA)** | Native Android media & music player with lossless audio, AI subtitles, MICA JAM & Liquid Glass UI | `Kotlin` `Jetpack Compose` `LibVLC` `Room` |
-| **[SRM_AUTOSUB_BOT](https://github.com/AWT-SRIRAM/SRM_AUTOSUB_BOT)** & **[SRM_TAMIL_SUB](https://github.com/AWT-SRIRAM/SRM_TAMIL_SUB)** | Automated subtitle generation & Tamil subtitle processing tools | `Python` `AI / Speech` |
-| **[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)** | Campus utility & student experience web platform | `JavaScript` |
+| **[MICA](https://github.com/AWT-SRIRAM/MICA)** | Native Android media & music player with lossless audio, AI subtitles, MICA JAM & Liquid Glass UI | `Kotlin` `Compose` `LibVLC` `Room` |
+| **[SRM_AUTOSUB_BOT](https://github.com/AWT-SRIRAM/SRM_AUTOSUB_BOT)** | Automated subtitle generation pipeline | `Python` `AI / Speech` |
+| **[SRM_TAMIL_SUB](https://github.com/AWT-SRIRAM/SRM_TAMIL_SUB)** | Tamil subtitle processing & automation tool | `Python` `Subtitles` |
+| **[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)** | Campus utility & student experience web app | `JavaScript` |
 | **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)** | Student career guidance & resource platform | `TypeScript` |
 | **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)** | Smart recall & productivity notebook project | `Python` `Jupyter` |
 | **[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)** | Interactive sales analytics & visualization dashboard | `Python` `Streamlit` |
-| **[carbontracker](https://github.com/AWT-SRIRAM/carbontracker)** & **[anime-bot](https://github.com/AWT-SRIRAM/anime-bot)** | Carbon footprint tracker & automation bot | `Python` |
+| **[carbontracker](https://github.com/AWT-SRIRAM/carbontracker)** | Carbon footprint tracking utility | `Python` |
+| **[anime-bot](https://github.com/AWT-SRIRAM/anime-bot)** | Automated media & chat bot | `Python` |
 
 ---
 
