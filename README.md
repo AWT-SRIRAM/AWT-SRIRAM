@@ -11,25 +11,27 @@
 ---
 
 ### 🚀 About Me
-- 📱 Building **[MICA](https://github.com/AWT-SRIRAM/MICA)** — a native Android video & music player featuring **Jetpack Compose**, **LibVLC**, **Lossless FLAC/ALAC**, **AI subtitles & translation**, **MICA JAM** listen-together sync, and a **Liquid Glass** UI.
-- 🛠️ Exploring Android architecture, media streaming, Python/Streamlit dashboards, and AI-assisted developer workflows.
-- ⚡ Automated CI/CD builds with **GitHub Actions**.
+I'm **Sriram S** (`AWT-SRIRAM`), an Android and full-stack developer focused on crafting fast, responsive applications with thoughtful UI/UX and practical AI integrations.
+
+- 📱 **Flagship Project — [MICA](https://github.com/AWT-SRIRAM/MICA):** I build and maintain **MICA**, a native Android video & music player powered by **Kotlin**, **Jetpack Compose**, **LibVLC**, and **Room**. It brings together **Lossless FLAC/ALAC** playback, **AI subtitle generation & translation**, **Spotify & YouTube playlist importing**, **MICA JAM** listen-together sync over LAN/Hotspot, a **Liquid Glass** interface, and automated **GitHub Actions** CI/CD releases.
+- 🧠 **AI & Productivity Apps:** I enjoy building tools that turn everyday workflows into clean, reliable software — from smart recall utilities (**[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)**) and student/campus platforms (**[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)**, **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)**) to interactive analytics dashboards (**[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)**).
+- ⚡ **Engineering Focus:** Smooth 60fps mobile rendering, off-main-thread media pipelines, clean state management, and shipping real-world builds directly to Android devices.
 
 ---
 
 ### 🧩 Featured Projects
 
-| Project | What It Is |
+| Project | Highlights |
 | --- | --- |
-| **[MICA](https://github.com/AWT-SRIRAM/MICA)** | All-in-one Android media & music player (Kotlin, Jetpack Compose, LibVLC, Room, AI Subtitles, MICA JAM) |
-| **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)** | Smart recall & productivity companion |
-| **[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)** | Campus utility & student platform |
+| **[MICA](https://github.com/AWT-SRIRAM/MICA)** | Native Android media & music player — Kotlin, Jetpack Compose, LibVLC, Lossless FLAC/ALAC, AI Subtitles, MICA JAM, Liquid Glass UI |
+| **[RECALLMATE](https://github.com/AWT-SRIRAM/RECALLMATE)** | Smart recall & personal productivity companion |
+| **[CAMPUS_BRITE](https://github.com/AWT-SRIRAM/CAMPUS_BRITE)** | Campus utility & student experience platform |
 | **[streamlit-sales-dashboard](https://github.com/AWT-SRIRAM/streamlit-sales-dashboard)** | Interactive sales analytics dashboard built with Python & Streamlit |
-| **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)** | Student career guidance & resource project |
+| **[STUDENT_CARRER](https://github.com/AWT-SRIRAM/STUDENT_CARRER)** | Student career guidance & learning resource app |
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tools
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
